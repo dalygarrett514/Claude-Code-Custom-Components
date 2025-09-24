@@ -5,7 +5,8 @@
   "dependencies": {
     "@tryretool/custom-component-support": "latest",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "reactflow": "^11.11.4"
   },
   "engines": {
     "node": ">=20.0.0"
@@ -13,6 +14,13 @@
   "scripts": {
     "dev": "npx retool-ccl dev",
     "deploy": "npx retool-ccl deploy"
+  },
+  "retoolCustomComponentLibraryConfig": {
+    "name": "ClaudeCode",
+    "label": "Claude Code",
+    "description": "Claude Code Components",
+    "entryPoint": "src/index.tsx",
+    "outputPath": "dist"
   },
   "browserslist": {
     "production": [
@@ -32,7 +40,7 @@
     "@typescript-eslint/parser": "^7.3.1",
     "eslint": "^8.57.0",
     "eslint-plugin-react": "^7.34.1",
-    "prettier": "^3.0.3",
-    "postcss-modules": "^6.0.0"
+    "postcss-modules": "^6.0.0",
+    "prettier": "^3.0.3"
   }
 }
